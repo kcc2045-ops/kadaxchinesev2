@@ -1,0 +1,36 @@
+{
+  "url": "http://127.0.0.1:8080/",
+  "viewports": {
+    "desktop": {
+      "width": 1280,
+      "height": 800,
+      "status": 200,
+      "title": "範文十二式",
+      "hasCanvas": true,
+      "bodyTextLen": 434,
+      "bodyTextHash": "861d99c97e0f95287b411bba251fa930a28bb5519cdff0d24ba171224868a6a7",
+      "bodyTextPrefix": "範文十二式水墨版 總覽 深度測驗 默書練習 學習進度 HKDSE 中文科指定範文 十二篇範文 宣紙上的溫習書齋 完整原文、必考詞",
+      "horizontalOverflow": false,
+      "consoleErrors": [],
+      "pageErrors": [],
+      "screenshot": "/workspace/screenshots/app-builder-preview.png"
+    },
+    "mobile": {
+      "width": 390,
+      "height": 844,
+      "status": 200,
+      "title": "範文十二式",
+      "hasCanvas": true,
+      "bodyTextLen": 416,
+      "bodyTextHash": "f79f95378817f61c34b0877009bb44f2b09649fc57e3db796f1f9c00432765d7",
+      "bodyTextPrefix": "範文十二式水墨版 HKDSE 中文科指定範文 十二篇範文 宣紙上的溫習書齋 完整原文、必考詞解、閃卡與仿真測驗、名句默書。向下捲",
+      "horizontalOverflow": false,
+      "consoleErrors": [],
+      "pageErrors": [],
+      "screenshot": "/workspace/screenshots/app-builder-preview-mobile.png"
+    }
+  },
+  "brandWarnings": [],
+  "authWarnings": [],
+  "verdictFile": "/workspace/screenshots/app-builder-preview.json"
+}
